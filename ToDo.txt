@@ -1,3 +1,9 @@
+Linking BETWEEN (sub)projects?
+- Årets Hjul (does not yet exist) relates to Kotel Screen
+- E.g. HTTP/HTTPS squeezed out of Projects Showcase project
+- GDrive 4 Linux below "Win -> Linux (does not yet exist)"
+- This idea in itself is a subprject of Porjects Showcase...
+
 <I think the point of the following is: Should I emphasize (external only) links with an appropriate Favicon icon?>
 (Post)processing of Markdown: for each [link](URL) -> [ICON link](URL), where ICON is the Favicon of the linked-to domain, with ALT TEXT and ToolTip like for the tech logos...
 (This way, I won't(?) have to save copies of (Fav)icons for ALL the domains(!), e.g. GitHub, that I link to)
@@ -22,9 +28,6 @@ Make Markdown file for all projects, then remove fallback code in displayProject
 
 Projects to be added:
 - "ABC" "FrontEnd"
-- WIN -> LINUX
-- Google Drive sync on Linux
-- Årets hjul - as part of "Kotel screen" project?
 
 Hardcoded data alternative for timelines snippet:
 "
